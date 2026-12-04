@@ -1,0 +1,6 @@
+{
+  "name": "SpotFree Music",
+  "description": "Import Spotify playlists via URL or text and listen from free audio sources with offline storage, real player controls, and AI track matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
